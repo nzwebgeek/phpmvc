@@ -36,7 +36,7 @@ $controller = "App\Controllers\\" . ucwords($params["controller"]);
 // interpolation
 $controller_object = new $controller;
 
-$controller_object->$action();
+$controller_object->$action(); 
 
 
 // front controller - gets requests
